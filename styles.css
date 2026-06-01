@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=Caprasimo&family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jersey+25&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)),
+    url(fond.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  max-height: 100vh;
+  max-width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+form {
+  display: flex;
+  margin-top: 20px;
+  flex-direction: row;
+  gap: 25px;
+  min-width: 60%;
+  padding: 30px;
+  border-radius: 20px;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.655);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  max-width: 90%;
+}
+
+label {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.imagelabel {
+  font-family: "caprasimo", sans-serif;
+}
+h1 {
+  font-family: "Caprasimo", sans-serif;
+}
+
+h3 {
+  font-family: "Caprasimo", sans-serif;
+  font-size: 25px;
+}
+
+input {
+  font-size: 14px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 6px;
+  margin-bottom: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  max-width: 100%;
+}
+
+.label-checkbox {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.label-checkbox:hover {
+  text-decoration: underline;
+  transition-duration: 0.1s;
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+}
+
+.check {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  flex-wrap: nowrap;
+}
+
+button {
+  min-width: 40%;
+  margin-top: 30px;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  color: black;
+  background-color: #cccccc60;
+}
+
+button:hover {
+  background-color: #ccc;
+  transition-duration: 0.5s;
+}
+
+#ready {
+  margin-left: 10px;
+}
+
+.image {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 500px;
+  background-color: rgba(199, 197, 197, 0.555);
+  padding: 10px;
+  min-width: 400px;
+  max-width: 90%;
+  border-radius: 5px;
+}
+
+.but-div {
+  display: flex;
+  justify-content: end;
+}
+
+@media (max-width: 1200px) {
+  form {
+    min-width: 80%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .content {
+    min-width: 95%;
+  }
+
+  .image {
+    order: 2;
+    min-height: 80px;
+    min-width: 95%;
+  }
+}
+
+@media (max-width: 900px) {
+  form {
+    min-width: 95%;
+  }
+}
