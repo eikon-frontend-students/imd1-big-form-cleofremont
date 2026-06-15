@@ -63,6 +63,7 @@ input {
   border-radius: 5px;
   border: 1px solid #ccc;
   max-width: 100%;
+  white-space: nowrap;
 }
 
 .label-checkbox {

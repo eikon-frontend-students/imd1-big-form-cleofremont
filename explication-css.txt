@@ -1,0 +1,2 @@
+J'ai mis "white-space: nowrap" dans la balise "input" pour que peu importe ce que l'utilisateur écrit , 
+ca ne revien pas à la ligne pour ne pas changer la mise en page 
