@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>add new item</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input
+        type="hidden"
+        name="access_key"
+        value="e08f11e2-9c78-4466-abfe-1df33b43b98f"
+      />
+
+      <div class="image">
+        <label for="image" class="imagelabel"
+          >Choisissez l'image du produit</label
+        >
+        <input type="file" id="fileInput" accept="image/*" />
+      </div>
+      <div class="content">
+        <h1>Add a new item</h1>
+        <label for="name-input">Name</label>
+        <input
+          type="text"
+          name="name-input"
+          id="name-input"
+          placeholder="Write the name of the new item"
+          required
+        />
+        <label for="price-input">Price</label>
+        <input
+          type="text"
+          name="price-input"
+          id="price-input"
+          placeholder="Write the price of the new item"
+          required
+        />
+        <h3>Sizes</h3>
+        <label class="label-checkbox">
+          <input type="checkbox" name="sizes-input" class="checkbox" />
+          Small
+        </label>
+        <label class="label-checkbox">
+          <input type="checkbox" name="sizes-input" class="checkbox" />
+          Medium
+        </label>
+        <label class="label-checkbox">
+          <input type="checkbox" name="sizes-input" class="checkbox" />
+          Large
+        </label>
+        <label class="label-checkbox">
+          <input type="checkbox" name="sizes-input" class="checkbox" />
+          X-large
+        </label>
+        <label class="label-checkbox">
+          <input type="checkbox" name="sizes-input" class="checkbox" />
+          XX-large
+        </label>
+
+        <br />
+        <div class="check">
+          <label for="ready" class="label-checkbox"
+            >The product is ready to be sold</label
+          >
+          <input type="checkbox" name="ready" id="ready" class="checkbox" />
+        </div>
+        <br />
+        <label for="description">Write the description here</label>
+        <input
+          type="text"
+          name="description"
+          id="description"
+          placeholder="Description here"
+        />
+        <div class="but-div">
+          <button type="submit">Envoyer</button>
+        </div>
+      </div>
+    </form>
+    <script scr="script.js"></script>
+  </body>
+</html>
